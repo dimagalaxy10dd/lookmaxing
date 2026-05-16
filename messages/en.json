@@ -1,0 +1,324 @@
+{
+  "Meta": {
+    "title": "AESTHETIQ — AI appearance analysis",
+    "description": "Scan your face, get a precise breakdown of your features, and follow a personalized plan to look your best."
+  },
+  "Brand": {
+    "name": "AESTHETIQ"
+  },
+  "Nav": {
+    "howItWorks": "How it works",
+    "cta": "Start analysis"
+  },
+  "Hero": {
+    "eyebrow": "AI appearance analysis",
+    "titleTop": "Unlock your",
+    "titleAccent": "best-looking self",
+    "subhead": "Take the quiz, scan your face, and see exactly how to look your best.",
+    "cta": "Start the analysis",
+    "ctaNote": "2 minutes · Instant result",
+    "rating": "Rated 4.8 / 5 by 2.4M people"
+  },
+  "BeforeAfter": {
+    "eyebrow": "Transformation",
+    "title": "From average to your ideal",
+    "subtitle": "Our AI shows your potential — and the exact steps to reach it.",
+    "before": "Now",
+    "after": "Potential"
+  },
+  "Blogger": {
+    "eyebrow": "As recommended by",
+    "quote": "The first tool that actually explains what to do with your appearance — not just hands you a score.",
+    "name": "Artem Vlasov",
+    "handle": "@vlasov · 480K followers"
+  },
+  "Reviews": {
+    "title": "What people say",
+    "ratingLine": "4.8 / 5 — over 120,000 ratings",
+    "items": {
+      "1": { "text": "Pleasantly surprised by my result — finally clear what to work on.", "author": "Alexander", "time": "4 days ago" },
+      "2": { "text": "Took the test in two minutes and the plan was genuinely useful.", "author": "Daria", "time": "1 week ago" },
+      "3": { "text": "Not just a score — real steps. Already see the difference.", "author": "Mark", "time": "2 weeks ago" }
+    }
+  },
+  "Analysis": {
+    "eyebrow": "What we analyze",
+    "title": "Every detail that shapes how you look",
+    "items": {
+      "jawline": {
+        "title": "Jawline & lower third",
+        "text": "Definition, angle and balance of your lower face."
+      },
+      "symmetry": {
+        "title": "Facial symmetry",
+        "text": "How evenly your features align across the center line."
+      },
+      "skin": {
+        "title": "Skin & texture",
+        "text": "Clarity, tone and the areas to focus your skincare on."
+      },
+      "eyes": {
+        "title": "Eye area",
+        "text": "Canthal tilt, under-eye area and overall expressiveness."
+      },
+      "hair": {
+        "title": "Hair & hairline",
+        "text": "Hairstyle and facial-hair options that fit your features."
+      },
+      "posture": {
+        "title": "Body & posture",
+        "text": "Posture and proportions that change your whole presence."
+      }
+    }
+  },
+  "Proof": {
+    "title": "Trusted by people who took looking better seriously",
+    "stat1Value": "2.4M",
+    "stat1Label": "analyses completed",
+    "stat2Value": "4.8 / 5",
+    "stat2Label": "average rating",
+    "stat3Value": "92%",
+    "stat3Label": "see progress within 30 days"
+  },
+  "Cta": {
+    "title": "Your transformation starts with one honest look",
+    "subhead": "See your score, understand your features, and get the exact steps to improve.",
+    "button": "Start the analysis",
+    "note": "2 minutes · Instant result"
+  },
+  "Footer": {
+    "tagline": "AI appearance analysis for men and women.",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "contact": "Contact",
+    "rights": "All rights reserved."
+  },
+  "Quiz": {
+    "back": "Back",
+    "stepLabel": "Step {current} of {total}",
+    "steps": {
+      "gender": {
+        "title": "Let's start — who are you?",
+        "subtitle": "We analyze men and women against different standards.",
+        "options": {
+          "male": "Man",
+          "female": "Woman"
+        }
+      },
+      "age": {
+        "title": "How old are you?",
+        "subtitle": "Your plan adapts to your age.",
+        "options": {
+          "a": "18–24",
+          "b": "25–34",
+          "c": "35–44",
+          "d": "45 and over"
+        }
+      },
+      "goal": {
+        "title": "What is your main goal?",
+        "subtitle": "Choose the one that fits you best.",
+        "fact": "Did you know? Most of a first impression comes from features you can actually improve.",
+        "options": {
+          "basics": "Learn the basics of looking good",
+          "features": "Sharpen my facial features",
+          "faceBody": "Improve my face and body",
+          "transformation": "A full transformation"
+        }
+      },
+      "focus": {
+        "title": "What do you want to improve first?",
+        "subtitle": "Pick your main area of focus.",
+        "options": {
+          "skin": "Skin and complexion",
+          "face": "Facial structure and features",
+          "hair": "Hair and hairstyle",
+          "body": "Body and physique"
+        }
+      },
+      "skin": {
+        "title": "How would you describe your skin?",
+        "subtitle": "This helps us tailor your skincare.",
+        "options": {
+          "clear": "Clear, no real issues",
+          "occasional": "Occasional breakouts",
+          "acne": "Frequent acne and inflammation",
+          "oily": "Very oily or very dry"
+        }
+      },
+      "sleep": {
+        "title": "How many hours do you usually sleep?",
+        "subtitle": "Sleep directly affects your skin and face.",
+        "fact": "Did you know? Too little sleep puffs up your face and dulls your skin by morning.",
+        "options": {
+          "a": "Less than 5 hours",
+          "b": "5–6 hours",
+          "c": "7–8 hours",
+          "d": "More than 8 hours"
+        }
+      },
+      "diet": {
+        "title": "How would you describe your diet?",
+        "subtitle": "Diet affects your skin, puffiness and tone.",
+        "fact": "Did you know? Excess sugar and salt increase puffiness and breakouts.",
+        "options": {
+          "poor": "Mostly fast food and sweets",
+          "average": "Average, like most people",
+          "good": "Mostly healthy",
+          "strict": "Strict and mindful"
+        }
+      },
+      "activity": {
+        "title": "How often do you train?",
+        "subtitle": "Exercise shapes your physique and posture.",
+        "options": {
+          "never": "I barely train",
+          "light": "1–2 times a week",
+          "regular": "3–4 times a week",
+          "daily": "Almost every day"
+        }
+      }
+    }
+  },
+  "Scan": {
+    "back": "Back",
+    "continue": "Continue",
+    "photoLabel": "Photo {current} of 2",
+    "howTo": "How to do it right",
+    "howToTitle": "How to take your photos",
+    "howToClose": "Got it",
+    "slotEmpty": "Tap to add a photo",
+    "slotFilled": "Tap to replace",
+    "slotProcessing": "Processing…",
+    "uploadProgress": "{done} of {total} ready",
+    "consent": "I consent to my photos being processed for appearance analysis.",
+    "face": {
+      "eyebrow": "Face photos",
+      "title": "Add your face photos",
+      "subtitle": "We need your face from the front and in profile from both sides.",
+      "howToLead": "The main thing — relax your face. We need your natural expression, the one you wear every day: don't pose, don't force a smile, don't tense your jaw.",
+      "howToIntro": "We need three angles of your face:",
+      "shots": {
+        "front": "Front",
+        "left": "Left profile",
+        "right": "Right profile"
+      },
+      "tips": {
+        "lighting": "Good, even lighting — face a window",
+        "expression": "A calm, resting face — no posing",
+        "clean": "No glasses, hat or hair on your face"
+      }
+    },
+    "body": {
+      "eyebrow": "Body photo",
+      "title": "Add your body photo",
+      "subtitle": "We need one full-length photo of you from the side.",
+      "howToLead": "Stand relaxed and natural — the way you normally stand. Don't straighten up on purpose and don't suck in your stomach.",
+      "howToIntro": "We need one photo:",
+      "shots": {
+        "side": "Side view"
+      },
+      "tips": {
+        "sideView": "Stand side-on, full body in frame",
+        "posture": "Relaxed, natural posture",
+        "clothing": "Fitted or minimal clothing"
+      }
+    }
+  },
+  "Insight": {
+    "back": "Back",
+    "quizTime": "Quiz completed in {time}",
+    "eyebrow": "Why the face",
+    "stat": "83%",
+    "claim": "of people's attention goes to your face when they judge how attractive you are.",
+    "source": "Based on an eye-tracking study of online dating profile evaluations.",
+    "cta": "Continue to face capture"
+  },
+  "Analyzing": {
+    "eyebrow": "Analysis",
+    "title": "Analysing your photos",
+    "subtitle": "Our AI is evaluating your answers and photos across 5 key parameters of appearance.",
+    "steps": {
+      "proportions": "Analysing facial proportions",
+      "symmetry": "Calculating symmetry",
+      "skin": "Skin and texture evaluation",
+      "jawline": "Analysing the jawline",
+      "compare": "Comparing with 1.2M profiles"
+    },
+    "reviewText": "Took the test in a couple of minutes — the result was genuinely spot on.",
+    "reviewAuthor": "Michael K."
+  },
+  "Offer": {
+    "eyebrow": "Analysis ready",
+    "title": "We know how to unlock your potential",
+    "lead": "We've built a ready plan — how to get the most out of your genetics and look as attractive as possible.",
+    "reportTitle": "What's inside your report",
+    "report": {
+      "strengths": "Your strengths and weaknesses",
+      "rank": "Which categories rank you above most people",
+      "focus": "What to focus on for the biggest gains",
+      "plan": "How to lift your overall score in 28 days"
+    },
+    "trust": "Our analysis is trained on 1.2M rated faces — 47 parameters across 5 metrics.",
+    "cta": "Continue"
+  },
+  "SignUp": {
+    "back": "Back",
+    "eyebrow": "Account",
+    "title": "Save your result",
+    "subtitle": "Create an account to unlock your full analysis and personal plan.",
+    "google": "Continue with Google",
+    "apple": "Continue with Apple",
+    "or": "or",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Create account",
+    "legal": "By creating an account you accept the Terms and Privacy Policy."
+  },
+  "Preview": {
+    "eyebrow": "Your potential",
+    "title": "Here's how you could look",
+    "now": "Now",
+    "potential": "Potential",
+    "locked": "Unlock the full result to reveal your potential.",
+    "cta": "Reveal my potential"
+  },
+  "Checkout": {
+    "offerStrip": "Special price ends in",
+    "eyebrow": "Your plan",
+    "title": "We'll take you to a 10 out of 10",
+    "lead": "The analysis showed where you are now. The subscription is your path to your maximum — a personal plan of what to change and how, step by step.",
+    "scoreNow": "Now",
+    "scorePotential": "Potential",
+    "benefits": {
+      "plan": "A personal plan built for your face and body",
+      "steps": "Exact steps — what to do, what to buy, what to avoid",
+      "content": "Video lessons and progress tracking by photo",
+      "trial": "7 days for $0.99, then $29.99/month — cancel anytime"
+    },
+    "promoLabel": "Promo code AESTHETIQ-86 activated",
+    "promoSave": "You save 86%",
+    "toPay": "To pay",
+    "payCard": "Pay by card",
+    "processing": "Processing payment…",
+    "secure": "Secure payment · SSL encryption",
+    "faqTitle": "Frequently asked questions",
+    "faq": {
+      "q1": "What does the subscription include?",
+      "a1": "Your full appearance report, a personal 28-day plan, video lessons and access to analysis updates.",
+      "q2": "How do I cancel?",
+      "a2": "Anytime in your account settings — one click, no calls or emails.",
+      "q3": "How long does the test take?",
+      "a3": "About 2 minutes of questions plus a couple of photos — your analysis is ready right away.",
+      "q4": "How safe is my data?",
+      "a4": "Photos are encrypted and used only for the analysis. You can delete them anytime."
+    },
+    "rating": "4.8 / 5 — over 120,000 ratings"
+  },
+  "Success": {
+    "title": "Payment successful",
+    "text": "Access unlocked. Next — a few questions to build your personal improvement plan.",
+    "cta": "Continue",
+    "note": "Prototype — the post-payment quiz and dashboard come in Phase 2."
+  }
+}
